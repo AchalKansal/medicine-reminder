@@ -19,3 +19,35 @@ gradle-app.setting
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+# Local configuration file (contains SDK path, etc.)
+local.properties
+
+# Log/OS files
+*.log
+.DS_Store
+
+# Android Studio build artifacts
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Keystore/signing files
+*.jks
+*.keystore
+
+# IntelliJ / Android Studio project files
+*.iml
+.idea/*
+!.idea/codeStyles
+!.idea/runConfigurations.xml
+
+# Google Services config (often contains API keys)
+google-services.json
+
+# Version control
+vcs.xml
