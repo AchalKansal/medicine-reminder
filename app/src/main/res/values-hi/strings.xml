@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">दवाई रिमाइंडर</string>
+
+    <!-- Main Screen -->
+    <string name="section_ongoing">चल रहे रिमाइंडर</string>
+    <string name="section_completed">पूर्ण रिमाइंडर</string>
+    <string name="no_active_reminders">कोई चल रहा रिमाइंडर नहीं।\n+ दबाएं नया जोड़ने के लिए।</string>
+    <string name="no_completed_reminders">अभी तक कोई पूर्ण रिमाइंडर नहीं।</string>
+    <string name="btn_add_reminder">रिमाइंडर जोड़ें</string>
+
+    <!-- Create Reminder -->
+    <string name="create_reminder_title">नया रिमाइंडर</string>
+    <string name="label_medicine_name">दवाई का नाम *</string>
+    <string name="hint_medicine_name">जैसे: मेटफॉर्मिन</string>
+    <string name="label_time">समय *</string>
+    <string name="btn_select_time">समय चुनें</string>
+    <string name="label_place">स्थान (वैकल्पिक)</string>
+    <string name="hint_place">जैसे: बेडसाइड टेबल</string>
+    <string name="label_reminder_type">रिमाइंडर प्रकार *</string>
+    <string name="type_one_time">एक बार</string>
+    <string name="type_regular">प्रतिदिन</string>
+    <string name="label_image">दवाई की फोटो (वैकल्पिक)</string>
+    <string name="btn_select_image">फोटो चुनें</string>
+    <string name="image_optional">कोई फोटो नहीं चुनी</string>
+    <string name="image_selected">फोटो चुनी ✓</string>
+    <string name="btn_save">रिमाइंडर सहेजें</string>
+    <string name="error_name_required">दवाई का नाम जरूरी है</string>
+    <string name="reminder_saved">%1$s के लिए रिमाइंडर सेट हो गया</string>
+
+    <!-- Alarm Screen -->
+    <string name="alarm_title">दवाई लेने का समय हो गया!</string>
+    <string name="btn_snooze">बाद में (5 मिनट)</string>
+    <string name="btn_close">ले लिया ✓</string>
+    <string name="snooze_hint">दवाई लेने के बाद "ले लिया" दबाएं</string>
+
+    <!-- Item -->
+    <string name="label_place_value">📍 %1$s</string>
+
+    <!-- Delete -->
+    <string name="delete_title">रिमाइंडर हटाएं</string>
+    <string name="delete_message">\"%1$s\" का रिमाइंडर हटाएं?</string>
+    <string name="btn_edit">बदलें</string>
+    <string name="btn_delete">हटाएं</string>
+    <string name="btn_cancel">रद्द करें</string>
+    <string name="edit_reminder_title">रिमाइंडर बदलें</string>
+    <string name="btn_update">रिमाइंडर अपडेट करें</string>
+    <string name="deleted_success">रिमाइंडर हटाया गया</string>
+
+    <!-- Notifications -->
+    <string name="notification_completed_title">दवाई ली ✓</string>
+    <string name="notification_completed_body">आपने %1$s ले लिया</string>
+
+    <!-- Completed section -->
+    <string name="btn_show_more">और देखें</string>
+    <string name="max_reminders_note">हम केवल आपके पिछले 20 पूर्ण रिमाइंडर रखते हैं।</string>
+
+    <!-- Permissions -->
+    <string name="permission_alarm_title">अलार्म की अनुमति दें</string>
+    <string name="permission_alarm_message">सही समय पर रिमाइंडर बजे इसके लिए, कृपया सेटिंग में जाकर अलार्म की अनुमति दें।</string>
+    <string name="btn_settings">सेटिंग खोलें</string>
+    <string name="btn_later">बाद में</string>
+</resources>

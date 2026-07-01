@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Medicine Reminder</string>
+
+    <!-- Main Screen -->
+    <string name="section_ongoing">Ongoing Reminders</string>
+    <string name="section_completed">Completed Reminders</string>
+    <string name="no_active_reminders">No ongoing reminders.\nTap + to add one.</string>
+    <string name="no_completed_reminders">No completed reminders yet.</string>
+    <string name="btn_add_reminder">Add Reminder</string>
+
+    <!-- Create Reminder -->
+    <string name="create_reminder_title">New Reminder</string>
+    <string name="label_medicine_name">Medicine Name *</string>
+    <string name="hint_medicine_name">e.g. Metformin</string>
+    <string name="label_time">Time *</string>
+    <string name="btn_select_time">Select Time</string>
+    <string name="label_place">Place (optional)</string>
+    <string name="hint_place">e.g. Bedside table</string>
+    <string name="label_reminder_type">Reminder Type *</string>
+    <string name="type_one_time">One Time</string>
+    <string name="type_regular">Daily</string>
+    <string name="label_image">Medicine Photo (optional)</string>
+    <string name="btn_select_image">Choose Photo</string>
+    <string name="image_optional">No photo selected</string>
+    <string name="image_selected">Photo selected ✓</string>
+    <string name="btn_save">Save Reminder</string>
+    <string name="error_name_required">Medicine name is required</string>
+    <string name="reminder_saved">Reminder set for %1$s</string>
+
+    <!-- Alarm Screen -->
+    <string name="alarm_title">Time to take your medicine!</string>
+    <string name="btn_snooze">Snooze (5 min)</string>
+    <string name="btn_close">Done ✓</string>
+    <string name="snooze_hint">Tap Done when you have taken the medicine</string>
+
+    <!-- Item -->
+    <string name="label_place_value">📍 %1$s</string>
+
+    <!-- Delete -->
+    <string name="delete_title">Delete Reminder</string>
+    <string name="delete_message">Delete reminder for \"%1$s\"?</string>
+    <string name="btn_edit">Edit</string>
+    <string name="btn_delete">Delete</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="edit_reminder_title">Edit Reminder</string>
+    <string name="btn_update">Update Reminder</string>
+    <string name="deleted_success">Reminder deleted</string>
+
+    <!-- Notifications -->
+    <string name="notification_completed_title">Medicine Taken ✓</string>
+    <string name="notification_completed_body">You have taken %1$s</string>
+
+    <!-- Completed section -->
+    <string name="btn_show_more">Show More</string>
+    <string name="max_reminders_note">We keep only your last 20 completed reminders.</string>
+
+    <!-- Permissions -->
+    <string name="permission_alarm_title">Allow Exact Alarms</string>
+    <string name="permission_alarm_message">To make sure reminders ring at the exact time, please allow this app to schedule exact alarms in Settings.</string>
+    <string name="btn_settings">Open Settings</string>
+    <string name="btn_later">Later</string>
+</resources>
