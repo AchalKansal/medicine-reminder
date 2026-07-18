@@ -1,0 +1,24 @@
+SHORT DESCRIPTION (80 char max)
+--------------------------------
+Never miss a dose. Simple offline medicine reminders with real alarms.
+
+
+FULL DESCRIPTION (4000 char max)
+--------------------------------
+Medicine Reminder helps you take your medicines on time, every time — with a simple reminder list and an alarm that's impossible to sleep through.
+
+WHAT IT DOES
+• Set a reminder for any medicine — just the name, the time, and (optionally) where it's kept and a photo of it
+• Choose One Time for a single dose, or Daily for medicines you take every day
+• Get a full-screen alarm with sound and vibration at the exact time, even if your phone is locked
+• Snooze 5 minutes if you're not ready, or tap Done once you've taken it
+• Reminders keep working after you restart your phone
+• See your last 20 completed reminders, so you can check what you've already taken
+
+BUILT TO BE PRIVATE
+Medicine Reminder works completely offline. It has no internet permission, so nothing you enter — medicine names, times, photos — ever leaves your device. There's no account to create, no ads, and no analytics or tracking of any kind.
+
+AVAILABLE IN
+English and Hindi (हिंदी)
+
+Whether it's a course of antibiotics or a daily medicine you take for years, Medicine Reminder keeps track so you don't have to.

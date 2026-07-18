@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- tablet body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M47,21 a24,24 0 1,0 0,48 a24,24 0 1,0 0,-48 Z" />
+
+    <!-- tablet score line -->
+    <path
+        android:strokeColor="#1565C0"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:pathData="M28,45 L66,45" />
+
+    <!-- clock badge -->
+    <path
+        android:fillColor="#2E7D32"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:pathData="M80,63 a17,17 0 1,0 0,34 a17,17 0 1,0 0,-34 Z" />
+
+    <!-- clock hands -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M80,80 L80,71" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.6"
+        android:strokeLineCap="round"
+        android:pathData="M80,80 L87,83" />
+
+    <!-- clock center dot -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M80,78.4 a1.6,1.6 0 1,0 0,3.2 a1.6,1.6 0 1,0 0,-3.2 Z" />
+
+</vector>
