@@ -4,6 +4,7 @@ import android.app.TimePickerDialog
 import android.net.Uri
 import android.os.Bundle
 import android.widget.Toast
+import androidx.activity.result.PickVisualMediaRequest
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.lifecycle.ViewModelProvider
 import androidx.lifecycle.lifecycleScope
@@ -32,7 +33,7 @@ class CreateReminderActivity : BaseActivity() {
     private val isEditMode get() = editReminderId != -1
 
     private val imagePickerLauncher = registerForActivityResult(
-        ActivityResultContracts.GetContent()
+        ActivityResultContracts.PickVisualMedia()
     ) { uri: Uri? ->
         uri ?: return@registerForActivityResult
         // Copying to internal storage can be several MB — do it off the main thread
@@ -52,6 +53,8 @@ class CreateReminderActivity : BaseActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityCreateReminderBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        applyTopInsetPadding(binding.appBarLayout)
+        applyBottomInsetPadding(binding.scrollContent)
 
         viewModel = ViewModelProvider(this)[ReminderViewModel::class.java]
         editReminderId = intent.getIntExtra("reminder_id", -1)
@@ -136,7 +139,9 @@ class CreateReminderActivity : BaseActivity() {
 
     private fun setupImagePicker() {
         binding.btnSelectImage.setOnClickListener {
-            imagePickerLauncher.launch("image/*")
+            imagePickerLauncher.launch(
+                PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly)
+            )
         }
     }
 

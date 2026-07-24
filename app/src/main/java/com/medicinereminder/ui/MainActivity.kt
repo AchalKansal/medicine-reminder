@@ -38,6 +38,8 @@ class MainActivity : BaseActivity() {
         super.onCreate(savedInstanceState)
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        applyTopInsetPadding(binding.appBarLayout)
+        applyBottomInsetMargin(binding.fabAddReminder)
 
         // Restore expanded state that survives recreate() (language toggle, rotation)
         showAllCompleted = savedInstanceState?.getBoolean("show_all_completed", false) ?: false

@@ -51,6 +51,8 @@ class ReminderAlarmActivity : BaseActivity() {
 
         binding = ActivityReminderAlarmBinding.inflate(layoutInflater)
         setContentView(binding.root)
+        applyTopInsetPadding(binding.root)
+        applyBottomInsetPadding(binding.root)
 
         viewModel = ViewModelProvider(this)[ReminderViewModel::class.java]
 
