@@ -27,6 +27,11 @@ local.properties
 *.log
 .DS_Store
 
+# Kotlin/Java compiled output
+*.class
+*.hprof
+.kotlin/
+
 # Android Studio build artifacts
 captures/
 .externalNativeBuild/
